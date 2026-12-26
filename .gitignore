@@ -1,0 +1,17 @@
+/build/
+/cmake-build-*/
+/out/
+/.vs/
+/CMakeFiles/
+/CMakeCache.txt
+/CMakeUserPresets.json
+/cmake_install.cmake
+/compile_commands.json
+*.exe
+*.obj
+*.pdb
+/out.bmp
+__pycache__/
+*.pyc
+/*.docx
+~$*
